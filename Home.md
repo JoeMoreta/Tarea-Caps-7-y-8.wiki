@@ -224,6 +224,165 @@ Vsalida = V/16 = 12V/16 = 0.75V
 
 ### Capítulo 8:
 
+* 36. Determine todas las corrientes que circulan en el circuito de la figura 8-90
+ 
+ 
+![image](https://user-images.githubusercontent.com/105681693/176735507-a387dceb-e2dc-4edb-a094-7d4db826200c.png)
+![image](https://user-images.githubusercontent.com/105681693/176735523-01da8cac-c43f-4ea2-b3e9-f1ede1423a7c.png)
+![image](https://user-images.githubusercontent.com/105681693/176735533-ee5336ed-9f06-4a45-ac18-f915e73d500a.png)
+
+ 
+34. En la figura 8-88, convierta cada red delta en una red Y.	
+ 
+![image](https://user-images.githubusercontent.com/105681693/176735552-7bcfe45a-f131-4fa0-b874-85c89cebe2f3.png)
+![image](https://user-images.githubusercontent.com/105681693/176735564-fb075afd-df83-4095-9125-91cb2800dee2.png)
+
+ 
+32. ¿Cuánta potencia se suministra a la carga cuando RL es un 10% más alta que su valor para transferencia de potencia máxima en el circuito de la figura 8-86?
+ 
+![image](https://user-images.githubusercontent.com/105681693/176735573-bf3ae113-4961-4ac7-ae54-1da200a47ef1.png)
+![image](https://user-images.githubusercontent.com/105681693/176735584-0a4d321e-2c60-445d-8031-9b345347dbec.png)
+
+ 
+30. En cada circuito mostrado en la figura 8-85, se tiene que transferir potencia máxima a la carga RL. Determine el valor apropiado de RL en cada caso.
+ 
+![image](https://user-images.githubusercontent.com/105681693/176735602-a78df2f2-b080-429f-a44c-68a40efd7a72.png)
+![image](https://user-images.githubusercontent.com/105681693/176735610-e1753358-e6fd-425f-9dc2-417d661070e4.png)
+
+ 
+28. En la figura 8-83, reduzca el circuito entre las terminales A y B a su equivalente Norton. 
+ 
+ 
+![image](https://user-images.githubusercontent.com/105681693/176735627-35e21c25-7be4-4c0b-aecc-4316fedd2ff2.png)
+![image](https://user-images.githubusercontent.com/105681693/176735662-9089e3c3-f468-4d06-ac75-0ef7b1999650.png)
+![image](https://user-images.githubusercontent.com/105681693/176735678-99c46a7d-01d6-451c-a34b-413b816a9be0.png)
+
+
+ 
+26. Con el teorema de Norton, determine la corriente que circula a través de R1 en la figura 8-80 cuando R8 = 8 kΩ.
+ 
+![image](https://user-images.githubusercontent.com/105681693/176735700-1da8182d-bc0c-4a7d-a686-971a062050e4.png)
+![image](https://user-images.githubusercontent.com/105681693/176735709-2485da70-41d2-4b47-afeb-6af1c38a2aea.png)
+ 
+
+24. Con el teorema de Norton, determine la corriente que circula a través del resistor de carga RL en la figura 8-77
+ 
+ 
+![image](https://user-images.githubusercontent.com/105681693/176735725-06fbd54a-d2ca-42a9-a588-9519a7122ff3.png)
+![image](https://user-images.githubusercontent.com/105681693/176735743-0757beec-e940-4eb6-b609-a4570f2209b0.png)
+![image](https://user-images.githubusercontent.com/105681693/176735752-3de91b93-456e-480a-b804-81dfdc2cd674.png)
+![image](https://user-images.githubusercontent.com/105681693/176735761-53780a53-926a-48f7-974c-eb9656e2d7cd.png)
+![image](https://user-images.githubusercontent.com/105681693/176735771-646d21bf-f3c6-4dfd-819e-3d0041c51e35.png)
+
+ 
+   
+22. Determine el equivalente de Thevenin del circuito mostrado en la figura 8-82 visto desde las terminales A y B.
+ 
+![image](https://user-images.githubusercontent.com/105681693/176735794-4647ef59-6529-4e22-8af1-1927269fb780.png)
+![image](https://user-images.githubusercontent.com/105681693/176735803-b4413a8c-d5e7-4c0e-a0ea-67512d9c5966.png)
+ 
+
+20. Determine la corriente que se dirige al punto A cuando R8 es de 1.0 kΩ, 5 kΩ, y 10 kΩ en la figura 8-80.
+ 
+ 
+![image](https://user-images.githubusercontent.com/105681693/176735823-2f24faad-aa29-43a7-90d6-72f9b6e60530.png)
+![image](https://user-images.githubusercontent.com/105681693/176735843-1d3de0f5-8e3f-4736-b67b-2032a1947384.png)
+![image](https://user-images.githubusercontent.com/105681693/176735866-de4a4f58-79cd-4fbc-8a11-d55d56509cf6.png)
+![image](https://user-images.githubusercontent.com/105681693/176735877-5859eb66-5fd1-41c9-8e63-b0a96c1f52dd.png)
+![image](https://user-images.githubusercontent.com/105681693/176735894-2fd7baa2-a93b-4f31-9bad-f3bb0d6365bc.png)
+ 
+18. Con el teorema de Thevenin, determine el voltaje entre los extremos de R4 en la figura 8-78.
+ 
+![image](https://user-images.githubusercontent.com/105681693/176735955-0d4cbb26-48c3-4417-a7bf-70265fe516c6.png)
+![image](https://user-images.githubusercontent.com/105681693/176735966-53267ad6-13bd-4cf1-92e1-79ad67d5a441.png)
+![image](https://user-images.githubusercontent.com/105681693/176735974-220406d3-a882-4192-944e-c59453982ad4.png)
+![image](https://user-images.githubusercontent.com/105681693/176735977-250c7192-e932-44ab-aa77-7ce5c0636804.png)
+![image](https://user-images.githubusercontent.com/105681693/176735992-32052e28-f04d-40d1-9830-3bfd06584fb5.png)
+![image](https://user-images.githubusercontent.com/105681693/176736001-6d6937d9-efe6-4dcf-a910-842620f8ebb5.png)
+![image](https://user-images.githubusercontent.com/105681693/176736009-7463244e-5997-41b6-91cc-4a9a71f7b038.png)
+
+ 
+ 
+16. Para cada uno de los circuitos de la figura 8-76, determine el equivalente de Thevenin como se ve desde las terminales A y B.
+ 
+![image](https://user-images.githubusercontent.com/105681693/176736032-c09db468-d6d8-4a3e-9a64-9dea9bb830fe.png)
+![image](https://user-images.githubusercontent.com/105681693/176736041-3a874add-c56d-4136-b262-aabaa3e3bbd3.png)
+ 
+
+14. Los interruptores mostrados en la figura 8-74 se cierran en secuencia, SW1 primero. Determine la corriente a través de R4 después del cierre de cada interruptor.
+
+![image](https://user-images.githubusercontent.com/105681693/176736060-8d0752d9-77fe-41db-872e-0c0b58c82a37.png)
+![image](https://user-images.githubusercontent.com/105681693/176736072-6f502b57-6d81-4c0e-8747-547601eeaab8.png)
+![image](https://user-images.githubusercontent.com/105681693/176736096-2690cb12-bccf-40ec-a5dd-d9ddd1adcb25.png)
+![image](https://user-images.githubusercontent.com/105681693/176736102-66cb69b3-5fb1-41bb-8ca1-fab59435de55.png)
+![image](https://user-images.githubusercontent.com/105681693/176736112-f19d77f4-a711-4b79-8da2-ff8a9cd32af5.png)
+![image](https://user-images.githubusercontent.com/105681693/176736121-9a72cc15-5e02-41a5-9b96-b4159994f092.png)
+![image](https://user-images.githubusercontent.com/105681693/176736127-ebc3b885-aaba-4fc4-b1d6-fa561d2d629a.png)
+
+ 
+ 32. El divisor de voltaje de la figura 7-75 tiene una carga controlada por interruptor. Determine el voltaje en cada toma (V1, V2 y V3) para cada posición del interruptor.
+ 
+![image](https://user-images.githubusercontent.com/105681693/176736170-a818ac52-d44d-4bd3-91f6-1747c0ed8431.png)
+
+
+34. Diseñe un divisor de voltaje que produzca una salida de 6 V sin carga y un mínimo de 5.5 V entre los extremos de una carga de 1.0 kΩ. El voltaje de fuente es de 24 V y la corriente extraída sin carga no debe exceder de 100 mA.
+
+![image](https://user-images.githubusercontent.com/105681693/176736189-9cc89c92-92d6-4a95-8a09-5a36e3eda6ed.png)
+
+
+36. ¿En cuál de los siguientes intervalos de voltaje presentará un voltímetro la mínima carga que haya en un circuito?
+ (a) 1 V (b) 10 V (c) 100 V (d) 1000 V.
+ 
+![image](https://user-images.githubusercontent.com/105681693/176736219-da6fe73d-080a-45bb-9cfc-d249fa73c842.png)
+
+38. Repita el problema 37 si se utiliza el voltímetro para medir voltaje entre los extremos de R4 en el circuito de la figura 7-62(b)
+ 
+![image](https://user-images.githubusercontent.com/105681693/176736236-74cd857f-4bd6-4cf1-bff1-39806ca07489.png)
+
+40. Determine la resistencia total y el voltaje en los nodos A, B y C de la red en escalera mostrada en la figura 7-78.
+
+![image](https://user-images.githubusercontent.com/105681693/176736257-2cee278a-f950-4d03-9c29-a619e89c5a44.png)
+
+42. En la figura 7-79, ¿cuál es el voltaje entre los extremos de cada resistor con 10 V entre A y B?
+
+![image](https://user-images.githubusercontent.com/105681693/176736273-d35d5b4d-c2ea-4507-928f-14e0d5205605.png)
+ 
+44. Determine VSALIDA para la red R/2R en escalera mostrada en la figura 7-81 para las siguientes condiciones: 
+(a) Interruptor SW2 conectado a 12 V y los demás conectados a tierra 
+(b) Interruptor SW1 conectado a 12 V y los demás conectados a tierra
+
+![image](https://user-images.githubusercontent.com/105681693/176736298-1aacd9bb-6a8f-4ecc-8591-f7f722e0dc07.png)
+
+46. Se conecta un resistor de valor desconocido a un circuito puente Wheatstone. Los parámetros del puente en equilibrio se establecen como sigue: RV  18 kΩ y R2/R4  0.02. ¿Cuál es RX?
+
+![image](https://user-images.githubusercontent.com/105681693/176736344-5eec779e-1fa5-4892-9e38-0159de82ae61.png)
+ 
+48. Determine el voltaje de salida para el puente desequilibrado mostrado en la figura 7-83 a una temperatura de 60o C. La característica de resistencia según la temperatura del termistor se muestra en la figura 7-60.
+ 
+![image](https://user-images.githubusercontent.com/105681693/176736378-c78a177c-8c95-4f9f-b5ff-e2e459e1bc96.png)
+
+50. ¿Son correctas las lecturas del medidor mostrado en la figura 7-85?
+
+![image](https://user-images.githubusercontent.com/105681693/176736402-cb8d3428-5a53-4b99-a47e-3bd90846deed.png)
+
+52. Vea los medidores ilustrados en la figura 7-87 y determine si hay una falla en el circuito. Si la hay, identifíquela.
+ 
+![image](https://user-images.githubusercontent.com/105681693/176736418-1f89d2c3-145a-4cca-9557-4deaafebd019.png)
+
+54. Si en la figura 7-89 R2 se abre, ¿qué voltajes se leerán en los puntos A, B y C?
+ 
+2. Convierta las fuentes de voltaje prácticas de la figura 8-67 en fuentes de corriente equivalentes.
+
+![image](https://user-images.githubusercontent.com/105681693/176736444-e49cf9da-8811-4ffc-af5e-e3e11f9303c2.png)
+
+ 
+4. Trace los circuitos equivalentes de fuentes de voltaje y corriente para la batería tipo D del problema 3
+
+![image](https://user-images.githubusercontent.com/105681693/176736478-889f79a5-3b16-4ba1-b6d0-2167b6fcca68.png)
+ 
+6. Convierta las fuentes de corriente prácticas de la figura 8-68 en fuentes de voltaje equivalentes.
+ 
+![image](https://user-images.githubusercontent.com/105681693/176736504-1890ee4a-8f18-4da0-b9d2-d7fced777f0a.png)
 
 
 ## Conclusiones:
