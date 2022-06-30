@@ -22,6 +22,15 @@
 ![image](https://user-images.githubusercontent.com/105681693/176706538-0f83905b-62ba-4213-be12-0a04cd84eae7.png)
 ![image](https://user-images.githubusercontent.com/105681693/176706623-1f5ca43a-a3e5-45ce-907e-c377997fab9a.png)
 ![image](https://user-images.githubusercontent.com/105681693/176706761-929dff98-f581-4085-8338-deec366e45cb.png)
+a) 6.98Ω                     b)405,79Ω                    c)3.22kΩ
+![image](https://user-images.githubusercontent.com/105681693/176707834-0d21edee-0996-4955-a318-b6dbd366ded8.png)
+Ir) 1 mA    I3) 440 µA    I5) 254 µA      I6) 169 µA
+
+
+
+
+
+
 
 
 
