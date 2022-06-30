@@ -10,14 +10,18 @@
 
 ### b) Capítulo 8:
 
+![image](https://user-images.githubusercontent.com/105681693/176601797-01c34f61-2b14-47ab-ad1a-d7e9b4fb1e8c.png)
 
 
 ## **Resolución de ejercicios:**
-### Capítulo 1:
+### Capítulo 7:
+![image](https://user-images.githubusercontent.com/105681693/176603491-d8a8b64e-eef7-4051-b4fc-cf23d77bd04d.png)
+![image](https://user-images.githubusercontent.com/105681693/176606959-5132c4e4-eaf5-4b9a-a68f-5bde8c8d2c82.png)
+![image](https://user-images.githubusercontent.com/105681693/176607143-27317b50-3646-493c-b08c-0e7fc45b1bc1.png)
 
 
 
-### Capítulo2
+### Capítulo 8:
 
 
 
@@ -36,7 +40,7 @@
 ## Bibliografía:
 
 - https://www.canva.com/design/DAFEYjLEuYA/EpwaowwjNhizo2YW4A6vdg/edit?layoutQuery=mapa+mental
--
+- https://app.idroo.com/boards/jIXjxeanxm
 
 
 
