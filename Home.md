@@ -39,16 +39,12 @@ Ir) 1 mA    I3) 440 µA    I5) 254 µA      I6) 169 µA
 
 
 ## Conclusiones:
-
-- 
-
-- 
+- Aprendimos a identificar los circuitos en serie y paralelo con la aplicación de ley de Ohm y lo aprendido en capítulos anteriores para resolverlos.
+- Entendimos el Teorema de Thévenin y, junto con ejercicios, comprendimos sus conversiones.
 
 ## Recomendaciones:
-
-- 
-
--
+- Realizar ejercicios de los sistema aprendidos.
+- Ver videos de referencia al teorema de Thévenin para profundizar y entenderlo mejor.
 
 ## Bibliografía:
 
