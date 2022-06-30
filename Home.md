@@ -1,8 +1,8 @@
 # **Tarea Capítulos 7 y 8**
 ## **1.	Objetivos:**
--
--
-- 
+- Aprender a identificar circuitos en serie y en paralelo y en seria asociados en un mismo circuito.
+- Aplicar la ley de Ohm junto con ese tema aprendido.
+- Entender el teorema de Thévenin y sus conversiones.
 ## **Marco Teórico:**
 ### a) Capítulo 7:
 
