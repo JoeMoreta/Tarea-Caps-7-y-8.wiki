@@ -25,7 +25,8 @@
 a) 6.98Ω                     b)405,79Ω                    c)3.22kΩ
 ![image](https://user-images.githubusercontent.com/105681693/176707834-0d21edee-0996-4955-a318-b6dbd366ded8.png)
 Ir) 1 mA    I3) 440 µA    I5) 254 µA      I6) 169 µA
-
+![image](https://user-images.githubusercontent.com/105681693/176709996-4eafa930-b156-4fa1-8ba5-78b8220290be.png)
+R1 ll (R2+R6)= 15,6   => Req= 3,61kΩ
 
 
 
