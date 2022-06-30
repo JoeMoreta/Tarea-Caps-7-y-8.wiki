@@ -8,6 +8,7 @@
 
 ![image](https://user-images.githubusercontent.com/105681693/175200139-ff60703d-948a-4cca-ad47-ef345f14f2cf.png)
 
+
 ### b) Capítulo 8:
 
 ![image](https://user-images.githubusercontent.com/105681693/176601797-01c34f61-2b14-47ab-ad1a-d7e9b4fb1e8c.png)
@@ -18,6 +19,9 @@
 ![image](https://user-images.githubusercontent.com/105681693/176603491-d8a8b64e-eef7-4051-b4fc-cf23d77bd04d.png)
 ![image](https://user-images.githubusercontent.com/105681693/176606959-5132c4e4-eaf5-4b9a-a68f-5bde8c8d2c82.png)
 ![image](https://user-images.githubusercontent.com/105681693/176607143-27317b50-3646-493c-b08c-0e7fc45b1bc1.png)
+![image](https://user-images.githubusercontent.com/105681693/176706538-0f83905b-62ba-4213-be12-0a04cd84eae7.png)
+![image](https://user-images.githubusercontent.com/105681693/176706623-1f5ca43a-a3e5-45ce-907e-c377997fab9a.png)
+![image](https://user-images.githubusercontent.com/105681693/176706761-929dff98-f581-4085-8338-deec366e45cb.png)
 
 
 
