@@ -50,7 +50,7 @@ Ir) 1 mA    I3) 440 µA    I5) 254 µA      I6) 169 µA
 
 - https://www.canva.com/design/DAFEYjLEuYA/EpwaowwjNhizo2YW4A6vdg/edit?layoutQuery=mapa+mental
 - https://app.idroo.com/boards/jIXjxeanxm
-
+- file:///C:/Users/EQUIPO/Desktop/Circuitos/5%20Principios%20de%20circuitos%20electricos%20Floyd-protegido.pdf
 
 
 
